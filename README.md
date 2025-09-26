@@ -1,24 +1,18 @@
-Tip Time - Solution Code
-=================================
+# Calculadora de Propinas
 
-Solution code for the [Android Basics with Compose](https://developer.android.com/courses/android-basics-compose/course): Tip Time app.
+Aplicación Android desarrollada en **Kotlin** con **Jetpack Compose** que permite calcular el monto de la propina y el total a pagar en función del consumo ingresado por el usuario.
 
+---
 
-Introduction
-------------
-The Tip Time app contains various UI elements for calculating a tip,
-teaching about user input, and State in Compose.
+# Características
+- Ingreso del monto de la cuenta.
+- Selección del porcentaje de propina.
+- Opción para redondear el total.
+- Interfaz moderna y sencilla gracias a **Jetpack Compose**.
 
+---
 
-Pre-requisites
---------------
-* Experience with Kotlin syntax.
-* How to create and run a project in Android Studio.
-
-
-Getting Started
----------------
-1. Install Android Studio, if you don't already have it.
-2. Download the sample.
-3. Import the sample into Android Studio.
-4. Build and run the sample.
+## 🛠️ Tecnologías utilizadas
+- **Kotlin**
+- **Jetpack Compose**
+- **Android Studio**
